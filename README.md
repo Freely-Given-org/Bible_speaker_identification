@@ -1,5 +1,7 @@
 # Bible_speaker_identification
 
+[![Licence](https://img.shields.io/github/license/Freely-Given-org/Bible_speaker_identification?label=licence)](https://github.com/Freely-Given-org/Bible_speaker_identification/blob/main/LICENSE)
+
 Reference data and algorithms for identifying speakers and quotations in Bible text
 
 The Bible contains a range of direct and indirect speech, as well as quotations, narrator interrupts, implicit speech, etc.
